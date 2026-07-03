@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.50",
-    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.50/CleanRoom-1.0.50.zip",
-    "notes":  "Initialize Documents: the folder-create now shows each document\u0027s status live (processing then OK/error) instead of appearing frozen.",
+    "version":  "1.0.51",
+    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.51/CleanRoom-1.0.51.zip",
+    "notes":  "Initialize Documents: disable create button + \u0027please wait\u0027 during generation, highlight/scroll the active document, distinct Load-documents button, completion message (web+WPF). Production Orders: NOA button now icon+tooltip; admin loading overlay; cart Save/Cancel no longer reloads the whole grid (only the saved row is refreshed) (web+WPF).",
     "libreOfficeUrl":  "https://github.com/tlalos/cleanroom-releases/releases/download/libreoffice/LibreOffice.zip"
 }
