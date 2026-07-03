@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.49",
-    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.49/CleanRoom-1.0.49.zip",
-    "notes":  "Production-order cart shows numbers with the Greek decimal comma. Initialize Documents auto-fills the folder description from the selected productions and the folder-create is verified against the source. Finder popup header no longer overlaps its rows.",
+    "version":  "1.0.50",
+    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.50/CleanRoom-1.0.50.zip",
+    "notes":  "Initialize Documents: the folder-create now shows each document\u0027s status live (processing then OK/error) instead of appearing frozen.",
     "libreOfficeUrl":  "https://github.com/tlalos/cleanroom-releases/releases/download/libreoffice/LibreOffice.zip"
 }
