@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.48",
-    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.48/CleanRoom-1.0.48.zip",
-    "notes":  "Fixes the production-order save (Invalid cast Int32 -\u003e Nullable\u003cInt32\u003e in DatabaseService.Scalar, which broke saving via GetOrCreateSubstance/GenerateProductBatch and other new-code paths). Production-order substance-weight check now compares grams correctly. Supplier Item cart: Add/Remove for Document Validation, real warehouse-release email, faithful audit log with user, Delete removes the log too, Substance field removed. Weighing + Sampling: COM port + live scale check moved to a Balance-settings window on the entry screen. Removed the Samples Shipping sidebar entry.",
+    "version":  "1.0.49",
+    "url":  "https://github.com/tlalos/cleanroom-releases/releases/download/v1.0.49/CleanRoom-1.0.49.zip",
+    "notes":  "Production-order cart shows numbers with the Greek decimal comma. Initialize Documents auto-fills the folder description from the selected productions and the folder-create is verified against the source. Finder popup header no longer overlaps its rows.",
     "libreOfficeUrl":  "https://github.com/tlalos/cleanroom-releases/releases/download/libreoffice/LibreOffice.zip"
 }
